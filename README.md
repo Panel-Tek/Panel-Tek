@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 -->
 <div align="center">
 
-<img src="./assets/banner.png" alt="Panel Tek" width="100%">
+<img width="1660" height="618" alt="banner" src="https://github.com/user-attachments/assets/518835a6-b14c-4d9f-8290-f1bd1044e29c" />
 
 <h1>Panel Tek</h1>
 
